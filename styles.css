@@ -69,3 +69,23 @@ figcaption,.small{font-size:.9375rem}
 @media(max-width:1100px) and (min-width:901px){.header{flex-wrap:wrap}.header nav{width:100%;justify-content:space-between}}
 @media(max-width:900px){.support-grid{gap:24px}.history-grid{grid-template-columns:1fr}.history-grid p{max-width:65ch}}
 @media(max-width:650px){.section{padding-block:60px}.intro{font-size:1.65rem}.lead{font-size:1.5rem}.brand span{font-size:1.2rem}h1{font-size:clamp(2.2rem,8.5vw,3.5rem)}.support-grid{gap:32px}.share-section h2{font-size:clamp(1.7rem,6.8vw,2.4rem)}}
+
+/* Archives et mémoire : bandeaux bleus, papier blanc et fonds gris. */
+.hero-banner{background:var(--fond-ceremoniel);color:var(--texte-sur-bleu);border-bottom:4px solid var(--jaune-normandie)}
+.hero-banner h1,.hero-banner .intro,.hero-banner .text-link{color:var(--texte-sur-bleu)}
+.hero-banner .hyphen{color:var(--jaune-normandie)}
+.hero-banner .primary{background:var(--blanc);color:var(--principal);border-color:var(--blanc)}
+.hero-figure{background:var(--fond-label);color:var(--texte);padding:24px;border-radius:var(--arrondi-images)}
+.hero-figure .image-stage{background:var(--fond-label);padding:0}
+.hero-figure figcaption{flex-wrap:wrap;border-top:2px solid var(--separation);padding-top:16px}
+#label{background:var(--fond-label)}
+.reading-band{background:var(--gris-clair);color:var(--principal);border-top:0}
+.support-section{background:var(--fond-soutiens)}
+.support-grid article{background:var(--fond-cartes);padding:28px;border-bottom:2px solid var(--separation)}
+.share-section{color:var(--texte-sur-bleu);border-top:4px solid var(--jaune-normandie);border-bottom:0}
+.share-section h2{color:var(--texte-sur-bleu)}
+.share-section .eyebrow::before{margin-inline:auto}
+footer{background:var(--fond-ceremoniel);color:var(--texte-sur-bleu);border-top:4px solid var(--jaune-normandie)}
+footer .brand{color:var(--texte-sur-bleu)}
+.hero-banner a:focus-visible,.share-section button:focus-visible,footer a:focus-visible{outline-color:var(--jaune-normandie)}
+@media(max-width:650px){.hero-figure{padding:20px}.support-grid article{padding:24px}}

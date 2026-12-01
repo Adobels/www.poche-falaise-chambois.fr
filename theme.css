@@ -1,10 +1,10 @@
 /* Réglages communs du site. Les choix validés dans le chat sont reportés ici. */
 :root {
-  /* Références RVB des chartes officielles Calvados et Région Normandie. */
+  /* Bleu officiel ; accents moyens relevés sur les captures du 1er décembre 2026. */
   --bleu-calvados: #004388;
-  --vert-calvados: #4EB051;
-  --rouge-normandie: #D20A28;
-  --jaune-normandie: #FFDC00;
+  --vert-calvados: #3C982C;
+  --rouge-normandie: #D32A13;
+  --jaune-normandie: #F99128;
   --noir: #000000;
   --blanc: #FFFFFF;
   --fond: var(--blanc);
@@ -16,7 +16,12 @@
   --gris-clair: #F3F3F3;
   --gris-separation: #B8B8B8;
   --encadre: var(--gris-clair);
-  --fond-ceremoniel: var(--blanc);
+  /* Thème « Archives et mémoire ». */
+  --fond-ceremoniel: var(--bleu-calvados);
+  --texte-sur-bleu: var(--blanc);
+  --fond-label: var(--blanc);
+  --fond-soutiens: var(--gris-clair);
+  --fond-cartes: var(--blanc);
   --police-titres: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --police-texte: 'Source Sans 3', Arial, Helvetica, sans-serif;
   --taille-texte: 1.25rem;
