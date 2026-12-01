@@ -37,7 +37,7 @@ jobs:
 
           output = Path('_site')
           output.mkdir()
-          for name in ('index.html', 'styles.css', 'script.js', 'robots.txt'):
+          for name in ('index.html', 'theme.css', 'styles.css', 'script.js', 'robots.txt'):
               shutil.copy2(name, output / name)
           if Path('CNAME').is_file():
               shutil.copy2('CNAME', output / 'CNAME')
