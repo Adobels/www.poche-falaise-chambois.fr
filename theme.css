@@ -1,14 +1,26 @@
 /* Réglages communs du site. Les choix validés dans le chat sont reportés ici. */
 :root {
-  --fond: #F7F5EF;
-  --principal: #233C53;
-  --texte: #252B28;
-  --encadre: #E7E1D5;
-  --accent: #8C4035;
-  --or: #A78648;
-  --police-titres: Georgia, 'Times New Roman', serif;
-  --police-texte: Arial, Helvetica, sans-serif;
-  --taille-texte: 1.125rem;
+  /* Références RVB des chartes officielles Calvados et Région Normandie. */
+  --bleu-calvados: #004388;
+  --vert-calvados: #4EB051;
+  --rouge-normandie: #D20A28;
+  --jaune-normandie: #FFDC00;
+  --noir: #000000;
+  --blanc: #FFFFFF;
+  --fond: var(--blanc);
+  --principal: var(--bleu-calvados);
+  --texte: var(--noir);
+  --accent: var(--rouge-normandie);
+  --or: var(--jaune-normandie);
+  /* Fonds et séparations strictement neutres, sans teinte pastel. */
+  --gris-clair: #F3F3F3;
+  --gris-separation: #B8B8B8;
+  --encadre: var(--gris-clair);
+  --fond-ceremoniel: var(--blanc);
+  --police-titres: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --police-texte: 'Source Sans 3', Arial, Helvetica, sans-serif;
+  --taille-texte: 1.25rem;
+  --separation: var(--gris-separation);
   --arrondi-images: 8px;
   /* Rayon proportionnel au contour du label (image de 1024 × 1536 px). */
   --arrondi-label: 10% / 6.667%;
