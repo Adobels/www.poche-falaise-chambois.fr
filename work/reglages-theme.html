@@ -1,0 +1,47 @@
+<div id="label-theme-preview" aria-label="Couleurs et typographie du label">
+  <style>
+    #label-theme-preview { --page:#F7F5EF; --ink:#252B28; --brand:#233C53; --panel:#E7E1D5; --accent:#8C4035; background:var(--page); color:var(--ink); padding:28px; font-family:Arial,sans-serif; font-size:16px; line-height:1.6; }
+    #label-theme-preview * { box-sizing:border-box; }
+    #label-theme-preview header { color:var(--brand); border-bottom:1px solid var(--panel); padding-bottom:16px; display:flex; flex-wrap:wrap; gap:12px 28px; }
+    #label-theme-preview .identity { font-weight:700; margin-right:auto; }
+    #label-theme-preview .hero { padding:36px 0; max-width:650px; }
+    #label-theme-preview h1 { font-size:2.5em; line-height:1.15; margin:10px 0 20px; font-weight:400; color:var(--brand); }
+    #label-theme-preview h2 { font-size:1.5em; line-height:1.25; color:var(--brand); margin:0 0 12px; font-weight:400; }
+    #label-theme-preview p { margin:0 0 16px; }
+    #label-theme-preview .eyebrow { color:var(--accent); font-size:.8em; letter-spacing:.08em; text-transform:uppercase; }
+    #label-theme-preview .columns { display:grid; grid-template-columns:1.25fr 1fr; gap:28px; }
+    #label-theme-preview aside { background:var(--panel); padding:24px; border-top:3px solid var(--accent); }
+    #label-theme-preview .section-label { color:var(--accent); font-size:.8em; margin-bottom:12px; }
+    #label-theme-preview footer { margin-top:28px; padding-top:16px; border-top:1px solid var(--panel); font-size:.8em; }
+    @media(max-width:520px) { #label-theme-preview { padding:20px; } #label-theme-preview .columns { grid-template-columns:1fr; } #label-theme-preview h1 { font-size:2em; } }
+  </style>
+  <header><span class="identity">Poche de Falaise-Chambois</span><span>Le label</span><span>Les soutiens</span></header>
+  <div class="hero"><div class="eyebrow">Comprendre et transmettre</div><h1>Un nom à comprendre.<br>Une histoire à transmettre.</h1><p>Le label Poche de Falaise-Chambois : découvrir sa démarche, comprendre le choix de son nom et connaître les personnes qui le soutiennent.</p></div>
+  <div class="columns"><section><div class="section-label">LE NOM</div><h2>Pourquoi Falaise-Chambois ?</h2><p>Des lieux, des faits et des sources pour comprendre cette dénomination et la transmettre.</p></section><aside><div class="section-label">LES SOUTIENS</div><h2>Des voix pour transmettre</h2><p>Historiens, écrivains et personnalités : leurs liens avec le sujet et leurs témoignages.</p></aside></div>
+  <footer>Aperçu de la direction « Publication historique »</footer>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('label-theme-preview');
+  const state = {fond:'#F7F5EF',titres:'#233C53',texte:'#252B28',encadres:'#E7E1D5',accent:'#8C4035',policeTitres:'Georgia',policeTexte:'Arial',taille:16};
+  const fonts = {Georgia:'Georgia, serif',Palatino:'Palatino, "Palatino Linotype", serif',Arial:'Arial, sans-serif',Verdana:'Verdana, sans-serif',Trebuchet:'"Trebuchet MS", sans-serif'};
+  function render() {
+    for (const [key, token] of Object.entries({fond:'page',titres:'brand',texte:'ink',encadres:'panel',accent:'accent'})) root.style.setProperty('--'+token,state[key]);
+    root.style.fontFamily=fonts[state.policeTexte];
+    root.style.fontSize=state.taille+'px';
+    root.querySelectorAll('h1,h2').forEach(el=>el.style.fontFamily=fonts[state.policeTitres]);
+  }
+  render();
+  if (globalThis.Tweak) {
+    const tweak = new Tweak({container:root,onChange:render});
+    tweak.addColorPicker(state,'fond',{label:'Fond',reference:'--page'});
+    tweak.addColorPicker(state,'titres',{label:'Titres et couleur principale',reference:'--brand'});
+    tweak.addColorPicker(state,'texte',{label:'Texte',reference:'--ink'});
+    tweak.addColorPicker(state,'encadres',{label:'Encadrés',reference:'--panel'});
+    tweak.addColorPicker(state,'accent',{label:'Accent',reference:'--accent'});
+    tweak.addSelect(state,'policeTitres',{label:'Police des titres',options:['Georgia','Palatino','Arial','Verdana','Trebuchet']});
+    tweak.addSelect(state,'policeTexte',{label:'Police du texte',options:['Arial','Verdana','Trebuchet','Georgia']});
+    tweak.addSlider(state,'taille',{label:'Taille du texte',min:14,max:22,step:1,unit:'px'});
+  }
+})();
+</script>

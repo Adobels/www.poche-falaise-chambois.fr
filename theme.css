@@ -1,0 +1,17 @@
+/* Réglages communs du site. Les choix validés dans le chat sont reportés ici. */
+:root {
+  --fond: #F7F5EF;
+  --principal: #233C53;
+  --texte: #252B28;
+  --encadre: #E7E1D5;
+  --accent: #8C4035;
+  --or: #A78648;
+  --police-titres: Georgia, 'Times New Roman', serif;
+  --police-texte: Arial, Helvetica, sans-serif;
+  --taille-texte: 1.125rem;
+  --arrondi-images: 8px;
+  /* Rayon proportionnel au contour du label (image de 1024 × 1536 px). */
+  --arrondi-label: 10% / 6.667%;
+  --label-zoom: 0.91;
+  --label-y: 0%;
+}
